@@ -1,57 +1,36 @@
-
 # Functional Specifications
-## Study Hours Tracker
+**Project: Study Hours Tracker**
 
-### Project Goals
-The goal of this project is to develop a C++ application
-that tracks weekly study hours for students in an
-organization. The program allows users to manage study
-records, calculate missing hours and fines, and view
-student rankings.
+### 1. Project Goals
+The goal of this project is to create a C++ application that helps students and organizations track weekly study hours. Users can manage study records, calculate missing hours and fines, and compare student performance through a leaderboard.
 
-### Learning Objective
-Learn how to use C++ vectors and structs to manage data,
-implement file reading and searching, and verify program
-functionality using Google Test.
+### 2. Learning Objective
+Learn how to use C++ vectors and structs to organize data, implement searching and updating operations, and use AI and Google Tests to develop and verify working code.
 
-### Program Features
+### 3. Program Features
 
-1. Display Records
-   - Display all student study records loaded from a CSV.
+**Display Study Records**
+- Load student records from a CSV file.
+- Display student names, weeks, and completed hours.
 
-2. Search Records
-   - Search for a student using their name and week.
-   - Display a message if the record does not exist.
+**Search for Students**
+- Search for a record using a student's name and week.
+- Display the matching record or a message if it doesn't exist.
 
-3. Add Records
-   - Add new student study records.
-   - Prevent duplicate student-week records.
-   - Reject negative study hours.
+**Add and Update Records**
+- Add new student study records.
+- Update the hours of existing records.
+- Prevent duplicate student-week records.
 
-4. Update Records
-   - Modify an existing student's completed hours.
-   - Reject updates for nonexistent records.
+**Calculate Missing Hours and Fines**
+- Require 10 study hours per week.
+- Calculate missing hours and charge $2.50 per missing hour.
 
-5. Calculate Missing Hours
-   - Require 10 study hours per week.
-   - Calculate hours missing from the requirement.
+**Student Leaderboard**
+- Calculate each student's total completed hours.
+- Rank students from highest to lowest.
 
-6. Calculate Fines
-   - Charge $2.50 per missing study hour.
-   - Students meeting the requirement receive no fine.
+### 4. User Interaction and Boundary Conditions
+Users interact with the program through a numbered terminal menu. The application reads 30 records from a CSV file, and changes remain in memory rather than being saved to the file.
 
-7. Student Leaderboard
-   - Calculate each student's total study hours.
-   - Rank students from highest to lowest.
-
-### User Interaction
-Users interact with the application through a numbered
-terminal menu. The program loads 30 records from a CSV
-file when it starts. Added and updated records are stored
-in memory and do not change the original CSV file.
-
-### Boundary Conditions
-The program rejects duplicate records, negative study
-hours, and empty names or weeks when adding records.
-Missing records return an unsuccessful search or update.
-An empty leaderboard produces no student rankings.
+The program rejects negative hours when adding or updating records, prevents duplicate entries, and handles nonexistent records. Invalid menu choices display an error message.
